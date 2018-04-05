@@ -17,3 +17,6 @@ cd Vue_Starter
 npm install
 npm start
 ````
+
+###### 3. How to start vue after doing `npm run build`?  
+Built files are meant to be served over an HTTP server. 
