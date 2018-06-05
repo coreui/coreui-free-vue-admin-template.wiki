@@ -1,7 +1,16 @@
 Welcome to the CoreUI-Vue wiki!
 
 FAQ:
-#### 1. `No such file or directory error` in `node_modules/`...  
+#### 1. `node_modules`
+
+Check what's your version of `node`, `npm`. Update when necessary. 
+
+Whenever you change node versions you'll need to remove your `node_modules`, `package-lock.json`
+and run `npm install`
+
+***
+
+##### `No such file or directory error` in `node_modules/`...  
 _sometimes things go wrong with `npm install`_  
 try:
 
@@ -11,7 +20,7 @@ try:
 
 ***
 
-#### 2. `Module build failed: Error: ENOENT: no such file or directory, scandir './node_modules/node-sass/vendor'`
+##### `Module build failed: Error: ENOENT: no such file or directory, scandir './node_modules/node-sass/vendor'`
 
 ERROR Failed to compile with 1 errors 23:33:38
 
@@ -21,7 +30,7 @@ run `npm rebuild node-sass`
 
 ***
 
-#### 3. Unable to start with this project
+#### 2. Unable to start with this project
 _assuming that you've got node & npm installed properly_  
 try this way:
 ````bash
@@ -30,7 +39,7 @@ npm install
 npm start
 ````
 ***
-#### 4. How to start vue after doing `npm run build`?  
+#### 3. How to start vue after doing `npm run build`?  
 Built files are meant to be served over an HTTP server. 
 
 If you don't have your own server, and you want to test your build locally, you can set up a local web server on your computer. See: https://www.npmjs.com/package/vue-http-server
