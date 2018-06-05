@@ -3,7 +3,7 @@ Welcome to the CoreUI-Vue wiki!
 FAQ:
 #### 1. `node_modules`
 
-Check what's your version of `node`, `npm`. Update when necessary. 
+Check what's your version of `node` and `npm`. Update when necessary. 
 
 Whenever you change node versions you'll need to remove your `node_modules`, `package-lock.json`
 and run `npm install`
