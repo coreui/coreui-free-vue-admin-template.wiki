@@ -42,17 +42,24 @@ npm start
 #### 3. How to start vue after doing `npm run build`?  
 Built files are meant to be served over an HTTP server. 
 
-If you don't have your own server, and you want to test your build locally, you can set up a local web server on your computer. See: https://www.npmjs.com/package/vue-http-server
+If you don't have your own server, and you want to test your build locally, you can set up a local web server on your computer. 
 
-install globally: 
-```bash
+##### 3a. : https://www.npmjs.com/package/vue-http-server
+
+````bash
+# install globally:
 npm install http-server -g
-```
-then navigate to your dist folder:
-```bash
+# then navigate to your dist folder:
 cd dist
-```
-and start the server:
-```bash
+# and start the server:
 http-server -o
+````
+
+##### 3b. : https://www.npmjs.com/package/serve
+
+```sh
+# install globally: 
+npm install -g serve
+# and start the server:
+serve -s dist
 ```
