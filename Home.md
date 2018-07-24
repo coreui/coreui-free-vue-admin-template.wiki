@@ -63,3 +63,6 @@ npm install -g serve
 # and start the server:
 serve -s dist
 ```
+***
+#### 4. Works with [`Vue CLI 3`](https://cli.vuejs.org/) and `Webpack 4`
+Tweaking the Webpack config can be done via the new `vue.config.js` file. If you want to add a Webpack plugin, place your code into the `configureWebpack` property. To see the runtime config, use the command `vue inspect`.
